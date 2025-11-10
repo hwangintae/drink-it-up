@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: drink-it-up
+
+
+
+val: local
